@@ -1,7 +1,8 @@
+
 [project]
 name = "heart-disease-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "Analysis of maximum heart rate, age, and recorded heart disease using the Cleveland Heart Disease dataset"
 readme = "README.md"
 authors = [
     { name = "Ihab Abumustafa", email = "jehab864@gmail.com" }
