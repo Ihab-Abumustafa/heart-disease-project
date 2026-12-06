@@ -62,4 +62,4 @@ The dataset files are included in the `data` folder. No additional downloads or 
 
 ## Public Repository
 
-GitHub URL: To be added after publication.
+GitHub URL: https://github.com/Ihab-Abumustafa/heart-disease-project
